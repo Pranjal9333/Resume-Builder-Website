@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ResuMint | Resume Maker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="index.html" aria-label="ResuMint home">
+        <span class="brand-mark"><i class="fa-solid fa-file-lines"></i></span>
+        ResuMint
+      </a>
+      <button class="nav-toggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="templates.html">Templates</a>
+        <a href="builder.html">Create Resume</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" aria-label="Toggle dark and light mode"><i class="fa-solid fa-moon"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow"><i class="fa-solid fa-bolt"></i> Premium resume studio</span>
+          <h1>Build Your Professional Resume in Minutes</h1>
+          <p>Design a polished, recruiter-ready resume with guided sections, live previews, templates, autosave, and one-click PDF export.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="builder.html"><i class="fa-solid fa-wand-magic-sparkles"></i> Create Resume</a>
+            <a class="btn btn-secondary" href="templates.html"><i class="fa-solid fa-layer-group"></i> View Templates</a>
+          </div>
+          <div class="trust-row" aria-label="Product highlights">
+            <span><i class="fa-solid fa-shield-halved"></i> Autosaved</span>
+            <span><i class="fa-solid fa-mobile-screen"></i> Responsive</span>
+            <span><i class="fa-solid fa-print"></i> Print-ready</span>
+          </div>
+        </div>
+        <div class="hero-visual reveal delay-1" aria-label="Resume preview sample">
+          <div class="app-window">
+            <div class="window-dots"><span></span><span></span><span></span></div>
+            <div class="resume-paper template-classic">
+              <div class="resume-head">
+                <div>
+                  <h2>Avery Parker</h2>
+                  <p>Product Designer</p>
+                </div>
+                <div class="resume-avatar">AP</div>
+              </div>
+              <div class="resume-lines wide"></div>
+              <div class="resume-lines"></div>
+              <div class="resume-columns">
+                <div>
+                  <h3>Experience</h3>
+                  <div class="resume-lines wide"></div>
+                  <div class="resume-lines"></div>
+                  <div class="resume-lines short"></div>
+                </div>
+                <div>
+                  <h3>Skills</h3>
+                  <div class="pill-list"><span>Figma</span><span>UX</span><span>React</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container section-heading reveal">
+        <span class="eyebrow">Everything you need</span>
+        <h2>Modern tools for a stronger first impression</h2>
+      </div>
+      <div class="container feature-grid">
+        <article class="feature-card reveal">
+          <i class="fa-solid fa-pen-nib"></i>
+          <h3>Easy to use</h3>
+          <p>Clean forms, helpful validation, and a live preview keep the writing flow fast and focused.</p>
+        </article>
+        <article class="feature-card reveal delay-1">
+          <i class="fa-solid fa-table-cells-large"></i>
+          <h3>Multiple Templates</h3>
+          <p>Choose from elegant professional styles that adapt to your profile and experience level.</p>
+        </article>
+        <article class="feature-card reveal delay-2">
+          <i class="fa-solid fa-file-pdf"></i>
+          <h3>Download PDF</h3>
+          <p>Export with browser print or PDF tools using a print-friendly, clean resume layout.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-inner reveal">
+        <div>
+          <span class="eyebrow">Ready when you are</span>
+          <h2>Start with a template, finish with confidence.</h2>
+        </div>
+        <a class="btn btn-primary" href="templates.html"><i class="fa-solid fa-arrow-right"></i> Explore Templates</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-file-lines"></i></span> ResuMint</a>
+        <p>Create crisp resumes without wrestling with layout tools.</p>
+      </div>
+      <div class="social-links">
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

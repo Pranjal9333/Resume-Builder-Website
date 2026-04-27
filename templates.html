@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Templates | ResuMint</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="templates">
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-file-lines"></i></span> ResuMint</a>
+      <button class="nav-toggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="templates.html" class="active">Templates</a>
+        <a href="builder.html">Create Resume</a>
+        <a href="index.html#contact">Contact</a>
+        <button class="theme-toggle" aria-label="Toggle dark and light mode"><i class="fa-solid fa-moon"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="container page-title reveal">
+      <span class="eyebrow">Template library</span>
+      <h1>Choose a resume style that fits the role</h1>
+      <p>Pick a polished foundation. You can switch templates any time before exporting.</p>
+    </section>
+
+    <section class="container template-grid" id="templateGrid" aria-label="Resume template choices">
+      <article class="template-card reveal" data-template="classic">
+        <div class="template-preview template-classic" role="img" aria-label="Classic resume preview">
+          <span></span><strong></strong><i></i><b></b><em></em>
+        </div>
+        <div class="template-info">
+          <h2>Classic</h2>
+          <p>Balanced and timeless for corporate roles.</p>
+          <button class="btn btn-primary use-template"><i class="fa-solid fa-check"></i> Use Template</button>
+        </div>
+      </article>
+      <article class="template-card reveal delay-1" data-template="modern">
+        <div class="template-preview template-modern" role="img" aria-label="Modern resume preview">
+          <span></span><strong></strong><i></i><b></b><em></em>
+        </div>
+        <div class="template-info">
+          <h2>Modern</h2>
+          <p>Bold sidebar layout for product and tech profiles.</p>
+          <button class="btn btn-primary use-template"><i class="fa-solid fa-check"></i> Use Template</button>
+        </div>
+      </article>
+      <article class="template-card reveal delay-2" data-template="minimal">
+        <div class="template-preview template-minimal" role="img" aria-label="Minimal resume preview">
+          <span></span><strong></strong><i></i><b></b><em></em>
+        </div>
+        <div class="template-info">
+          <h2>Minimal</h2>
+          <p>Quiet typography and generous whitespace.</p>
+          <button class="btn btn-primary use-template"><i class="fa-solid fa-check"></i> Use Template</button>
+        </div>
+      </article>
+      <article class="template-card reveal" data-template="executive">
+        <div class="template-preview template-executive" role="img" aria-label="Executive resume preview">
+          <span></span><strong></strong><i></i><b></b><em></em>
+        </div>
+        <div class="template-info">
+          <h2>Executive</h2>
+          <p>Refined contrast for senior leadership stories.</p>
+          <button class="btn btn-primary use-template"><i class="fa-solid fa-check"></i> Use Template</button>
+        </div>
+      </article>
+      <article class="template-card reveal delay-1" data-template="creative">
+        <div class="template-preview template-creative" role="img" aria-label="Creative resume preview">
+          <span></span><strong></strong><i></i><b></b><em></em>
+        </div>
+        <div class="template-info">
+          <h2>Creative</h2>
+          <p>Fresh accents for design, content, and marketing.</p>
+          <button class="btn btn-primary use-template"><i class="fa-solid fa-check"></i> Use Template</button>
+        </div>
+      </article>
+      <article class="template-card reveal delay-2" data-template="compact">
+        <div class="template-preview template-compact" role="img" aria-label="Compact resume preview">
+          <span></span><strong></strong><i></i><b></b><em></em>
+        </div>
+        <div class="template-info">
+          <h2>Compact</h2>
+          <p>Dense and scannable for experienced candidates.</p>
+          <button class="btn btn-primary use-template"><i class="fa-solid fa-check"></i> Use Template</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <p>ResuMint templates are stored locally in your browser.</p>
+      <div class="social-links">
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

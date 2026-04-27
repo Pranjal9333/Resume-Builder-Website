@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preview Resume | ResuMint</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="preview">
+  <header class="site-header no-print">
+    <nav class="navbar container">
+      <a class="brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-file-lines"></i></span> ResuMint</a>
+      <button class="nav-toggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="templates.html">Templates</a>
+        <a href="builder.html">Create Resume</a>
+        <a href="index.html#contact">Contact</a>
+        <button class="theme-toggle" aria-label="Toggle dark and light mode"><i class="fa-solid fa-moon"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="preview-page container">
+    <section class="preview-actions no-print reveal">
+      <div>
+        <span class="eyebrow">Final preview</span>
+        <h1>Your resume is ready</h1>
+      </div>
+      <div class="action-row">
+        <a class="btn btn-secondary" href="builder.html"><i class="fa-solid fa-pen"></i> Edit</a>
+        <button class="btn btn-primary" id="downloadPdf"><i class="fa-solid fa-download"></i> Download as PDF</button>
+      </div>
+    </section>
+    <section class="paper-stage reveal delay-1">
+      <div id="finalResume" class="resume-output template-classic printable"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

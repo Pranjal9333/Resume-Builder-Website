@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Resume | ResuMint</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="builder">
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-file-lines"></i></span> ResuMint</a>
+      <button class="nav-toggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="templates.html">Templates</a>
+        <a href="builder.html" class="active">Create Resume</a>
+        <a href="index.html#contact">Contact</a>
+        <button class="theme-toggle" aria-label="Toggle dark and light mode"><i class="fa-solid fa-moon"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="builder-shell container">
+    <section class="builder-panel reveal">
+      <div class="builder-top">
+        <div>
+          <span class="eyebrow">Resume builder</span>
+          <h1>Create your resume</h1>
+        </div>
+        <a class="btn btn-secondary" href="preview.html"><i class="fa-solid fa-eye"></i> Preview</a>
+      </div>
+      <div class="progress-wrap" aria-label="Resume completion progress">
+        <div class="progress-meta"><span>Completion</span><strong id="progressText">0%</strong></div>
+        <div class="progress-track"><span id="progressBar"></span></div>
+      </div>
+
+      <form id="resumeForm" novalidate>
+        <fieldset class="form-section">
+          <legend><i class="fa-solid fa-user"></i> Personal Details</legend>
+          <div class="form-grid">
+            <label class="photo-field full">
+              Profile Photo
+              <div class="photo-upload">
+                <div class="photo-thumb" id="photoThumb"><i class="fa-solid fa-user"></i></div>
+                <div class="photo-controls">
+                  <input type="file" name="photoInput" id="photoInput" accept="image/*">
+                  <button type="button" class="btn btn-secondary" id="removePhoto"><i class="fa-solid fa-trash"></i> Remove Photo</button>
+                </div>
+              </div>
+            </label>
+            <label>Full Name<input type="text" name="name" placeholder="Avery Parker" required></label>
+            <label>Email<input type="email" name="email" placeholder="avery@email.com" required></label>
+            <label>Phone<input type="tel" name="phone" placeholder="+1 555 0134" required></label>
+            <label>Address<input type="text" name="address" placeholder="New York, NY"></label>
+            <label class="full">Professional Summary<textarea name="summary" rows="4" placeholder="A concise summary of your strengths, achievements, and career direction."></textarea></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="form-section">
+          <legend><i class="fa-solid fa-graduation-cap"></i> Education</legend>
+          <div id="educationList" class="dynamic-list"></div>
+          <button type="button" class="btn btn-secondary add-btn" data-section="education"><i class="fa-solid fa-plus"></i> Add Education</button>
+        </fieldset>
+
+        <fieldset class="form-section">
+          <legend><i class="fa-solid fa-screwdriver-wrench"></i> Skills</legend>
+          <label>Skills<textarea name="skills" rows="3" placeholder="JavaScript, React, UX Research, SQL"></textarea></label>
+        </fieldset>
+
+        <fieldset class="form-section">
+          <legend><i class="fa-solid fa-briefcase"></i> Experience</legend>
+          <div id="experienceList" class="dynamic-list"></div>
+          <button type="button" class="btn btn-secondary add-btn" data-section="experience"><i class="fa-solid fa-plus"></i> Add Experience</button>
+        </fieldset>
+
+        <fieldset class="form-section">
+          <legend><i class="fa-solid fa-diagram-project"></i> Projects</legend>
+          <div id="projectsList" class="dynamic-list"></div>
+          <button type="button" class="btn btn-secondary add-btn" data-section="projects"><i class="fa-solid fa-plus"></i> Add Project</button>
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="button" class="btn btn-secondary" id="clearData"><i class="fa-solid fa-rotate-left"></i> Reset</button>
+          <a class="btn btn-primary" href="preview.html"><i class="fa-solid fa-file-export"></i> Finish Resume</a>
+        </div>
+      </form>
+    </section>
+
+    <aside class="live-preview reveal delay-1">
+      <div class="preview-toolbar">
+        <span>Live Preview</span>
+        <select id="templateSelect" aria-label="Choose resume template">
+          <option value="classic">Classic</option>
+          <option value="modern">Modern</option>
+          <option value="minimal">Minimal</option>
+          <option value="executive">Executive</option>
+          <option value="creative">Creative</option>
+          <option value="compact">Compact</option>
+        </select>
+      </div>
+      <div id="resumePreview" class="resume-output template-classic"></div>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
